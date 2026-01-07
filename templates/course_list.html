@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="page-title">Courses</h1>
+
+<div class="grid">
+    {% for course in courses %}
+    <div class="card">
+        <h3>{{ course.title }}</h3>
+        <p class="muted">{{ course.level }}</p>
+        <p class="count">{{ course.enrollments_count }} enrollments</p>
+        <a class="btn" href="{% url 'course-detail' course.id %}">
+            View details
+        </a>
+    </div>
+    {% empty %}
+        <p>No courses available</p>
+    {% endfor %}
+</div>
+{% endblock %}

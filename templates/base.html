@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Academy</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo">ACADEMY</div>
+        <nav class="nav">
+            <a href="/courses/">Courses</a>
+            <a href="/swagger/">API</a>
+            <a href="/admin/">Admin</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="footer">
+    © Academy Platform
+</footer>
+
+</body>
+</html>

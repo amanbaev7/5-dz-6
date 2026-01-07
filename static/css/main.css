@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav a {
+    margin-left: 20px;
+    color: #94a3b8;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #38bdf8;
+}
+
+.page-title {
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #020617;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #1e293b;
+}
+
+.card.wide {
+    max-width: 700px;
+}
+
+.muted {
+    color: #94a3b8;
+}
+
+.count {
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    background: #0284c7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn.secondary {
+    background: #334155;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.status.active { color: #22c55e; }
+.status.completed { color: #38bdf8; }
+.status.dropped { color: #ef4444; }
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}

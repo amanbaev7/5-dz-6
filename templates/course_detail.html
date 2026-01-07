@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card wide">
+    <h1>{{ course.title }}</h1>
+
+    <p class="muted">Level: {{ course.level }}</p>
+    <p class="description">{{ course.description }}</p>
+
+    <div class="meta">
+        <span>Owner: {{ course.owner }}</span>
+        <span>Enrollments: {{ course.enrollments_count }}</span>
+    </div>
+
+    <a class="btn secondary"
+       href="{% url 'course-enrollments' course.id %}">
+        View enrollments
+    </a>
+</div>
+{% endblock %}
